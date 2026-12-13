@@ -6,13 +6,7 @@ return {
 
     -- }
     opts.dashboard.preset.header = [[
-        k
-     a
-       v
-|\.-*-.
-|( ( 0 )
-|/`*-*`
-
+        collect. curate. create. reset.
 ]]
   end,
 }
